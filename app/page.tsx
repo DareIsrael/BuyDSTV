@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Hero } from '@/components/Hero';
+import { AboutBusiness } from '@/components/AboutBusiness';
 
 export const metadata: Metadata = {
   title: 'Buy DSTV & GOTV Decoders Online in Nigeria — BuyDSTV',
@@ -11,5 +12,10 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  return <Hero />;
+  return (
+    <>
+      <Hero />
+      <AboutBusiness />
+    </>
+  );
 }

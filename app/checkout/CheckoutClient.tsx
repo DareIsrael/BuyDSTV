@@ -279,14 +279,25 @@ export const CheckoutClient: React.FC<CheckoutClientProps> = ({
                   </div>
                 )}
 
-                <Button
+                {/* <Button
                   onClick={onSubmit}
                   isLoading={isLoading}
                   disabled={!selectedPackage}
                   className="w-full"
                 >
                   Pay Now — {formatPrice(totalPrice)}
-                </Button>
+                </Button> */}
+
+
+                <Button
+  onClick={onSubmit}
+  isLoading={isLoading}
+  disabled={true}
+  className="w-full"
+>
+  Payments Temporarily Unavailable
+</Button>
+
                 <p className="text-center text-xs text-gray-400 mt-2 flex items-center justify-center gap-1.5">
                   <svg className="w-4 h-4 text-green-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
